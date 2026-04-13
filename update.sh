@@ -1,5 +1,5 @@
 #!/bin/bash
-REPO="Em4nnn/em4nhackui"   # senin repo
+REPO="Em4nn26/em4nnn"   # senin repo
 LOCAL_VERSION="v1.0.0"     # şu anki sürüm
 
 echo "🔎 Güncelleme kontrol ediliyor..."
