@@ -1,3 +1,168 @@
+# 🚀 Em4nnn
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/Em4nn26/Em4nnn?style=for-the-badge">
+  <img src="https://img.shields.io/github/forks/Em4nn26/Em4nnn?style=for-the-badge">
+  <img src="https://img.shields.io/github/license/Em4nn26/Em4nnn?style=for-the-badge">
+</p>
+
+> ⚡ Powerful and lightweight terminal-based tool
+
+---
+
+## 📸 Preview
+
+```bash
+Coming soon...
+```
+
+---
+
+## ✨ Features
+
+* ⚡ Fast and lightweight
+* 🧩 Easy installation
+* 💻 Supports Linux / Termux / MacOS
+* 🔧 Simple bash-based usage
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/Em4nn26/Em4nnn.git
+cd Em4nnn
+chmod +x em4nhackui.sh
+./em4nhackui.sh
+```
+
+---
+
+## ⚙️ Requirements
+
+* Bash
+* Git
+* Linux / Termux / MacOS
+
+---
+
+## ❗ Troubleshooting
+
+**Permission denied**
+
+```bash
+chmod +x em4nhackui.sh
+```
+
+**File not found**
+
+```bash
+ls
+```
+
+**Run manually**
+
+```bash
+bash em4nhackui.sh
+```
+
+---
+
+## 🛠️ Usage
+
+Run the script and follow the instructions on screen.
+
+---
+
+## 🌍 Türkçe
+
+> ⚡ Güçlü ve hafif terminal tabanlı araç
+
+---
+
+## ✨ Özellikler
+
+* ⚡ Hızlı ve hafif
+* 🧩 Kolay kurulum
+* 💻 Linux / Termux / MacOS desteği
+* 🔧 Bash script ile basit kullanım
+
+---
+
+## 📦 Kurulum
+
+```bash
+git clone https://github.com/Em4nn26/Em4nnn.git
+cd Em4nnn
+chmod +x em4nhackui.sh
+./em4nhackui.sh
+```
+
+---
+
+## ⚙️ Gereksinimler
+
+* Bash
+* Git
+* Linux / Termux / MacOS
+
+---
+
+## ❗ Hata Çözümleri
+
+**İzin hatası**
+
+```bash
+chmod +x em4nhackui.sh
+```
+
+**Dosya bulunamadı**
+
+```bash
+ls
+```
+
+**Manuel çalıştırma**
+
+```bash
+bash em4nhackui.sh
+```
+
+---
+
+## 🛠️ Kullanım
+
+Script çalıştırıldıktan sonra ekrandaki yönergeleri takip edin.
+
+---
+
+## 🤝 Katkıda Bulunma
+
+Pull request'ler kabul edilir. Büyük değişiklikler için önce issue açınız.
+
+---
+
+## 📄 Lisans
+
+MIT License
+
+---
+
+## ⭐ Destek
+
+Projeyi beğendiysen ⭐ bırakmayı unutma!
+
+---
+
+İstersen README’yi bir seviye daha yükseltiriz:
+
+* 🔥 hareketli banner (çok havalı durur)
+* 🖥️ gerçek terminal çıktısı (profesyonel görünüm)
+* 📊 kullanım örnekleri
+* 🎯 “ne işe yarar” kısmını daha agresif/havalı yazım
+
+
+
 # Em4nnn
 Em4nnn in 2026 ---》@Em4nn26 
 Em4nnn is ComeBack 2026《
