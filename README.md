@@ -70,7 +70,9 @@ bash em4nhackui.sh
 
 ## 🛠️ Usage
 
-Run the script and follow the instructions on screen.
+First;
+1- Download the required libraries using the 99 option.
+2- After downloading, you can use them as you wish.
 
 ---
 
@@ -132,7 +134,9 @@ bash em4nhackui.sh
 
 ## 🛠️ Kullanım
 
-Script çalıştırıldıktan sonra ekrandaki yönergeleri takip edin.
+ilk olarak;
+1- 99 seçeneğini kullanarak lazım olan kütüphaneleri indirin.
+2- İndirdikten sonra istediğiniz gibi kullanabilirsiniz.
 
 ---
 
