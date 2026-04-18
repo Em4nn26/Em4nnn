@@ -32,8 +32,8 @@ Coming soon...
 ```bash
 git clone https://github.com/Em4nn26/Em4nnn.git
 cd Em4nnn
-chmod +x em4nhackui.sh
-./em4nhackui.sh
+chmod +x em4nhackui.SH
+./em4nhackui.SH
 ```
 
 ---
