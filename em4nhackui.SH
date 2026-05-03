@@ -294,7 +294,7 @@ while true; do
                 echo -e "${C}Enough-Reborn zaten mevcut, atlanıyor.${W}"
             fi
             
-            CAMHACK_REPO="https://github.com/username/CamHack.git"
+            CAMHACK_REPO="https://github.com/Devil-Tigers/CamHack.git"
             if [ ! -d "$HOME/CamHack" ]; then
                 git clone "$CAMHACK_REPO" "$HOME/CamHack"
             else
