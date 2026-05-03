@@ -1,21 +1,29 @@
 #!/bin/bash
-REPO="Em4nn26/em4nnn"   # senin repo
-LOCAL_VERSION="v1.0.0"     # şu anki sürüm
+
+REPO="Em4nn26/em4nnn"
+BRANCH="main"
 
 echo "🔎 Güncelleme kontrol ediliyor..."
 
-# GitHub API'den en son sürümü al
+# Latest version (release varsa)
 LATEST_VERSION=$(curl -s https://api.github.com/repos/$REPO/releases/latest | grep tag_name | cut -d '"' -f4)
 
-if [ "$LOCAL_VERSION" != "$LATEST_VERSION" ]; then
-    echo "⚡ Yeni sürüm bulundu: $LATEST_VERSION"
-    echo "📥 Güncelleniyor..."
-    
-    # en son sürümü indir ve yükle
-    git fetch --all
-    git reset --hard origin/main
+# Eğer release yoksa fallback
+if [ -z "$LATEST_VERSION" ]; then
+    LATEST_VERSION=$(git ls-remote https://github.com/$REPO.git refs/heads/$BRANCH | cut -f1)
+fi
 
-    echo "✅ Güncelleme tamamlandı!"
+# Local commit
+LOCAL_VERSION=$(git rev-parse HEAD 2>/dev/null)
+
+if [ "$LOCAL_VERSION" != "$LATEST_VERSION" ]; then
+    echo "⚡ Güncelleme bulundu!"
+    echo "📥 Güncelleniyor..."
+
+    git fetch origin
+    git reset --hard origin/$BRANCH
+
+    echo "✅ Güncellendi!"
 else
-    echo "✅ Zaten güncelsiniz ($LOCAL_VERSION)"
+    echo "✅ Zaten güncelsin."
 fi
