@@ -123,8 +123,10 @@ chmod +x em4nhackui.sh
 
 **Dosya bulunamadı**
 
-```bash
-ls
+```sudo apt install dos2unix
+dos2unix em4nhackui.SH
+chmod +x em4nhackui.SH
+./em4nhackui.SH
 ```
 
 **Manuel çalıştırma**
