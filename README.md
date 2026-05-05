@@ -149,26 +149,10 @@ ilk olarak;
 
 Pull request'ler kabul edilir. Büyük değişiklikler için önce issue açınız.
 
----
-
-## 📄 Lisans
-
-MIT License
-
----
 
 ## ⭐ Destek
 
 Projeyi beğendiysen ⭐ bırakmayı unutma!
-
----
-
-İstersen README’yi bir seviye daha yükseltiriz:
-
-* 🔥 hareketli banner (çok havalı durur)
-* 🖥️ gerçek terminal çıktısı (profesyonel görünüm)
-* 📊 kullanım örnekleri
-* 🎯 “ne işe yarar” kısmını daha agresif/havalı yazım
 
 
 
